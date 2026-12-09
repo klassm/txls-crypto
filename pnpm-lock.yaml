@@ -407,8 +407,8 @@ importers:
         specifier: ^26.6.5
         version: 26.6.11
       '@types/node-cron':
-        specifier: ^3.0.11
-        version: 3.0.11
+        specifier: ^4.0.0
+        version: 4.6.0
       nock:
         specifier: ^15.0.0
         version: 15.0.7(supports-color@8.1.1)
@@ -1325,8 +1325,9 @@ packages:
   '@types/multer@2.3.0':
     resolution: {integrity: sha512-i7STIm9V4K2MPH4ZYMtrZAwNxs3kglk2LgleaTuB9pUXgADBcQYQuYMd7+6xgTIxfoggIkFA/DkkvycdZpIARA==}
 
-  '@types/node-cron@3.0.11':
-    resolution: {integrity: sha512-0ikrnug3/IyneSHqCBeslAhlK2aBfYek1fGo4bP4QnZPmiqSGRK+Oy7ZMisLWkesffJvQ1cqAcBnJC+8+nxIAg==}
+  '@types/node-cron@4.6.0':
+    resolution: {integrity: sha512-W+qhXKkYVo4sZhZ/cDDP/pkgQFNGyQ805+kTYOCz9BOoMiZphFr31gpWur6LY2BdgN9n0gDINbMyo3b102tj+A==}
+    deprecated: This is a stub types definition. node-cron provides its own type definitions, so you do not need this installed.
 
   '@types/node@26.6.11':
     resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
@@ -4457,7 +4458,9 @@ snapshots:
     dependencies:
       '@types/express': 5.0.6
 
-  '@types/node-cron@3.0.11': {}
+  '@types/node-cron@4.6.0':
+    dependencies:
+      node-cron: 4.6.0
 
   '@types/node@26.6.11':
     dependencies:
